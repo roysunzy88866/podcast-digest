@@ -358,7 +358,8 @@
     "q4WC4TowkBo": "2026-10-18-talks-teach-your-agent-to-prove-it-s-done-nick",
     "7Y4sbZgBdnc": "2026-10-19-talks-is-the-agent-harness-dead-jediah-katz-sp",
     "L4dUFimVDKU": "2026-10-19-talks-backtest-your-agent-against-yesterday-s",
-    "TjeCcDkuyao": "2026-10-20-talks-terence-tao-yu-deng-why-we-build-open-ma"
+    "TjeCcDkuyao": "2026-10-20-talks-terence-tao-yu-deng-why-we-build-open-ma",
+    "PvFjbPYEOZI": "2026-10-21-talks-nvidia-gtc-berlin-2026-keynote-with-ceo"
   },
   "blocked": {
     "2025-06-19-lennys-ai-prompt-engineering-in-2025-sander-sch": 1
@@ -366,7 +367,8 @@
   "audioWanted": {
     "2026-09-02-twist-vc-experts-on-why-physical-ai-funding-is": "https://rss.podscribe.ai/p/traffic.megaphone.fm/LTANT7305736664.mp3",
     "2026-08-28-twist-breaking-down-nvidia-s-hugging-face-and": "https://rss.podscribe.ai/p/traffic.megaphone.fm/LTANT9523716331.mp3",
-    "2026-11-25-productpodcast-datadog-vp-of-product-on-the-7-levers-of": "https://www.buzzsprout.com/90361/episodes/20179889-datadog-vp-of-product-on-the-7-levers-of-enterprise-product-strategy-in-the-ai-era-data-distribution-ecosystem-price-ux-speed-compliance-ryan-salva-e321.mp3"
+    "2026-11-25-productpodcast-datadog-vp-of-product-on-the-7-levers-of": "https://www.buzzsprout.com/90361/episodes/20179889-datadog-vp-of-product-on-the-7-levers-of-enterprise-product-strategy-in-the-ai-era-data-distribution-ecosystem-price-ux-speed-compliance-ryan-salva-e321.mp3",
+    "2026-12-02-pragmatic-how-ramp-builds-with-ai": "https://api.substack.com/feed/podcast/227231684/3d60e6f32d19243832096f9942308374.mp3"
   },
   "transient": {
     "2026-08-03-pmf-he-fired-almost-everyone-kept-2-engineer": 1,
@@ -418,8 +420,9 @@
     "2026-09-23-twist-vcs-would-bet-on-open-source-ai-over-ope": 2,
     "2026-09-25-cogrev-zero-to-one-in-ai-safety-halcyon-s-mike": 2,
     "2026-09-27-cogrev-ai-am-what-if-it-works-too-well-colludin": 2,
-    "2026-12-02-pg-evals-llm-judge": 2,
-    "2026-10-21-talks-nvidia-gtc-berlin-2026-keynote-with-ceo": 2
+    "2026-12-02-aiandi-how-openai-decides-what-to-ship": 2,
+    "2026-12-02-beyondcoding-how-google-deepmind-engineers-work-with": 1,
+    "2026-12-02-pragmatic-how-ramp-builds-with-ai": 1
   },
   "redoDone": {
     "2026-10-02-nopriors-the-future-of-frontier-model-architectur": "feed 里已找不到",
@@ -899,7 +902,7 @@
   },
   "cutoffs": {
     "lennys": "2026-11-30T13:04:13.000Z",
-    "pg": "2026-11-24T00:34:06.000Z",
+    "pg": "2026-12-02T00:18:49.000Z",
     "a16z": "2026-11-30T11:00:00.000Z",
     "yc": "2026-12-02T06:40:40.000Z",
     "mad": "2026-10-29T14:11:54.000Z",
@@ -4549,6 +4552,18 @@
       "reason": "转瞬失败连败 3 次(浓缩/翻译反复不合格),停手待人工;删账本条目+挪回目录可重试",
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
       "pubDate": "2026-12-01T20:18:12.000Z"
+    },
+    {
+      "id": "2026-12-02-pg-evals-llm-judge",
+      "reason": "转瞬失败连败 3 次(浓缩/翻译反复不合格),停手待人工;删账本条目+挪回目录可重试",
+      "title": "How Hims & Hers Uses Evals to Let AI Talk to Patients",
+      "pubDate": "2026-12-02T00:18:49.000Z"
+    },
+    {
+      "id": "2026-10-21-talks-nvidia-gtc-berlin-2026-keynote-with-ceo",
+      "reason": "转瞬失败连败 3 次(浓缩/翻译反复不合格),停手待人工;删账本条目+挪回目录可重试",
+      "title": "NVIDIA GTC Berlin 2026 Keynote With CEO Jensen Huang",
+      "pubDate": "2026-10-21T00:00:00.000Z"
     }
   ]
 }
