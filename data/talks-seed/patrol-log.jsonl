@@ -5193,3 +5193,4 @@
 {"ts":"2026-12-03T01:57:06.901Z","action":"judge-failed","channel":"greylock","videoId":"o63XjB2UYoA","title":"AI Simulations to Enable Better Decision Making","error":"判官不可达或输出解析不出(可重试)"}
 {"ts":"2026-12-03T01:57:38.937Z","action":"prefilter-skip","channel":"cursor","videoId":"Yu6zWJ-xh9E","title":"Cursor is now Grok Build","reason":"时长 171s < 下限 1500s"}
 {"ts":"2026-12-03T01:59:11.151Z","action":"meta-failed","channel":"cursor","videoId":"m1TbcQjPhNw","title":"Coordinating Agents on Large-Scale Work with Cursor Projects","error":"yt-dlp --no-download 失败(exit 1):ble to download API page: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082) (caused by SSLError('[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)')); please report this issue on  https://gith"}
+{"ts":"2026-12-03T02:00:01.741Z","action":"push-failed","videoId":null,"error":"pull --rebase + push 连败 3 次;种子已在本地提交,下轮巡航随新提交重推"}
