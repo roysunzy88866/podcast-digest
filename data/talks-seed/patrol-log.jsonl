@@ -6506,3 +6506,4 @@
 {"ts":"2026-12-16T08:05:53.767Z","action":"judge-failed","channel":"cursor","videoId":"UkbI8NI83zg","title":"Meet Grok Build","error":"判官不可达或输出解析不出(可重试)"}
 {"ts":"2026-12-16T08:06:19.782Z","action":"judge-failed","channel":"cursor","videoId":"m1TbcQjPhNw","title":"Coordinating Agents on Large-Scale Work with Cursor Projects","error":"判官不可达或输出解析不出(可重试)"}
 {"ts":"2026-12-16T08:10:53.341Z","action":"push-failed","videoId":null,"error":"pull --rebase + push 连败 3 次;种子已在本地提交,下轮巡航随新提交重推"}
+{"ts":"2026-12-16T13:41:52.614Z","action":"git-pull-failed","videoId":null,"error":"error: RPC failed; curl 28 Failed to connect to github.com port 443 after 75001 ms: Couldn't connect to server\nfatal: expected flush after ref listing\n"}
