@@ -7919,3 +7919,4 @@
 {"ts":"2026-12-29T13:53:43.975Z","action":"meta-failed","channel":"cursor","videoId":"P-boUImLOAk","title":"Grok Build 101","error":"yt-dlp --no-download 失败(exit 1):ay also be missing\nERROR: [youtube] P-boUImLOAk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also"}
 {"ts":"2026-12-29T13:54:10.936Z","action":"judge-failed","channel":"cursor","videoId":"UkbI8NI83zg","title":"Meet Grok Build","error":"判官不可达或输出解析不出(可重试)"}
 {"ts":"2026-12-29T13:54:33.504Z","action":"judge-failed","channel":"cursor","videoId":"m1TbcQjPhNw","title":"Coordinating Agents on Large-Scale Work with Cursor Projects","error":"判官不可达或输出解析不出(可重试)"}
+{"ts":"2026-12-29T13:59:07.979Z","action":"push-failed","videoId":null,"error":"pull --rebase + push 连败 3 次;种子已在本地提交,下轮巡航随新提交重推"}
